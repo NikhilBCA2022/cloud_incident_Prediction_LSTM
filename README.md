@@ -1,5 +1,5 @@
 # Cloud Service Incident Prediction using LSTM (RNN)
-# By: NIKIHL J | A869145025037 , ADITYA D NAIK | A869145025027
+
 
 
 ## Project Overview
